@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T00:58:17",
+  "generated_at": "2026-12-20T17:34:37",
   "amazon": {
     "path": "Order_History_12_fichiers_fusionnes.xlsx",
-    "sha256": "89cd3938b6297ee1352559a94b1dca00d06a900bde3647af3b6d62dc7f723754",
-    "size": 7940577
+    "sha256": "fc0fbbd92157203a95685ef63e958b9c6ba05dbf7474c5c930a092cc88f0c70c",
+    "size": 8009684
   },
   "cdiscount": {
     "path": "ASIN_Code_Barre_Cdiscount.xlsx",
