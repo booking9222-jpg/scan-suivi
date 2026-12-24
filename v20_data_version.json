@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:02:47",
+  "generated_at": "2026-12-24T12:02:56",
   "amazon": {
     "path": "Order_History_12_fichiers_fusionnes.xlsx",
     "sha256": "c2dae6ea47b24ffba6d373c75ba952baa5b25ca34e3f335e5780eac6babb24b1",
@@ -7,7 +7,7 @@
   },
   "cdiscount": {
     "path": "ASIN_Code_Barre_Cdiscount.xlsx",
-    "sha256": "b1184afa820a130ea336d8e451a8807741aa7bc6f3677508429843093b4672f8",
-    "size": 530068
+    "sha256": "5790b0f48be9d42619f828f16ef170d780d4e8babf1afa2efab7eb9a75314394",
+    "size": 534826
   }
 }
